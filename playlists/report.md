@@ -1,10 +1,10 @@
 # Relatorio de atualizacao - IPTV BR
 
-- Data: 2026-11-29T14:59:15
-- Tempo de execucao: 23.0s
+- Data: 2026-11-30T18:15:03
+- Tempo de execucao: 21.1s
 - Canais coletados (dedup): 284
-- Canais estaveis (passaram): 150
-- Canais fora do ar: 134
+- Canais estaveis (passaram): 151
+- Canais fora do ar: 133
 
 ## Fontes
 
