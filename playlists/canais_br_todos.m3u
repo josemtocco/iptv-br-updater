@@ -1,7 +1,7 @@
 #EXTM3U
 # Todos os canais coletados (fontes publicas/legais)
-# Gerado em: 2026-12-13T20:51:01
-# Total de canais: 266
+# Gerado em: 2026-12-15T00:22:26
+# Total de canais: 272
 
 #EXTINF:-1 tvg-id="PlusMaisUm.br@HD",+MaisUm (720p)
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
@@ -29,7 +29,7 @@ http://45.177.114.115/ARTE1/index.m3u8
 #EXTVLCOPT:http-referrer=https://awtv.com.br
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AXN.br@SD",AXN (720p)
-http://170.83.16.50/AXN/index.m3u8
+https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Band.br@SD",Band (576p)
 https://media.cdntvms.com.br/band_sat/index.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD",Band Sports (1080p)
@@ -95,6 +95,8 @@ https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 #EXTINF:-1 tvg-id="CINDIETV.br@HD",CINDIE TV (1080p)
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 tvg-id="Cinemax.br@SD",Cinemax (720p)
+https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-id="CinturaoVerde.br@SD",Cinturao Verde
 https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassiqueTV.br@SD",Classique TV (360p)
@@ -123,6 +125,8 @@ http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-id="DespertarTV.br@HD",Despertar TV (720p)
 https://br.conectmy.com.br/DespertarTV/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTheater.br@SD",Discovery Theater (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="DumDum.br@SD",DumDum (720p)
 http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-id="ElementalChannel.br@SD",Elemental Channel (1080p)
@@ -133,8 +137,14 @@ https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-id="ESPN3.br@SD",ESPN 3 (1080p)
 http://190.83.2.182:8090/ESPN3/index.m3u8
+#EXTINF:-1 tvg-id="ESPN3.br@HD",ESPN 3 HD (720p)
+https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN4.br@SD",ESPN 4 (1080p)
 http://181.78.197.59:8000/play/a07n/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4.br@HD",ESPN 4 HD (720p)
+https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN.br@HD",ESPN HD (720p)
+https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="EUTV.br@SD",EUTV (720p)
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-id="FalaLitoral.br@SD",Fala Litoral (480p)
@@ -169,10 +179,12 @@ https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="GospelMovieTV.br@SD",Gospel Movie TV (360p)
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 tvg-id="History.br@SD",History (720p)
-http://45.177.114.114/HISTORY/index.m3u8
+https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="IMPDTVWorldwide.br@SD",IMPD TV Worldwide (1080p)
 #EXTVLCOPT:http-referrer=https://igrejamundial.nuvemplay.live
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscovery.br@SD",Investigation Discovery (720p)
+https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="ISTV.br@SD",ISTV (720p) [Not 24/7]
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-id="J3NEWSTV.br@SD",J3NEWS TV
@@ -267,8 +279,8 @@ http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
 http://186.219.52.187/seculo21/index.m3u8
 #EXTINF:-1 tvg-id="RedeSPTV.br@SD",Rede SPTV (360p)
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br@SD",Rede TV! (720p)
-http://170.83.16.50/REDE_TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeTV.br@HD",Rede TV! (720p)
+https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeTVMais.br@SD",Rede TV! Mais (720p)
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br@SD",Rede TV! SP (720p) [Not 24/7]
